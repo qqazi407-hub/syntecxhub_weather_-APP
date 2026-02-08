@@ -1,0 +1,65 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background-image: url("background.jpeg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.app{
+  background:#ffffff;
+  width:90%;
+  max-width:400px;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.app h1{
+  margin-bottom:20px;
+  color:#333;
+}
+
+select, button{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:16px;
+}
+
+button{
+  background:#4facfe;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#00c6ff;
+}
+
+.weather-box{
+  margin-top:20px;
+  padding:15px;
+  background:#f3f6f9;
+  border-radius:10px;
+  color:#333;
+}
+
+.weather-box h2{
+  margin-bottom:10px;
+}
